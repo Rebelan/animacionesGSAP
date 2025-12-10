@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>VioletNav Solutions</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="hero">
+  <nav class="nav">
+    <div class="logo">
+      <img src="logoAnimaciones.png" alt="VioletNav Solutions logo">
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#features">Servicios</a></li>
+      <li><a href="#services">Presupuesto</a></li>
+      <li><a href="#contact">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero-content">
+    <div class="hero-text">
+      <h1 class="title">Desarrollo web moderno y animado</h1>
+      <p class="subtitle">Creamos experiencias digitales rápidas, atractivas y optimizadas.</p>
+
+      <div class="cta-wrap">
+        <button id="cta" class="cta">Contáctanos</button>
+        <a href="#features" class="ghost">Ver servicios</a>
+      </div>
+    </div>
+
+    <!-- MOCKUP NORMAL -->
+    <div class="hero-visual">
+      <div class="mockup">
+        <div class="mockup-bar"></div>
+        <div class="mockup-content"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="features" class="features">
+  <h2 class="section-title">Nuestros servicios</h2>
+  <p class="section-intro">Soluciones web completas para tu proyecto digital.</p>
+
+  <div class="cards">
+    <article class="card">
+      <h3>Frontend</h3>
+      <p>Diseños modernos, responsive y animados.</p>
+    </article>
+
+    <article class="card">
+      <h3>Backend</h3>
+      <p>APIs seguras, rápidas y escalables.</p>
+    </article>
+
+    <article class="card">
+      <h3>SEO</h3>
+      <p>Optimización para buscadores y velocidad.</p>
+    </article>
+
+    <article class="card">
+      <h3>UI/UX</h3>
+      <p>Diseño orientado a la experiencia del usuario.</p>
+    </article>
+  </div>
+</section>
+
+<section id="services" class="services">
+  <div class="services-inner">
+    <h2>¿Empezamos tu proyecto?</h2>
+    <p>Pide tu presupuesto sin compromiso.</p>
+    <button id="cta-2" class="cta cta-large">Solicitar presupuesto</button>
+  </div>
+</section>
+
+<footer id="contact" class="footer">
+  <div class="footer-inner">
+    <div>
+      <!-- LOGO EN FOOTER -->
+      <img src="logoAnimaciones.png" alt="VioletNav Solutions logo" class="footer-logo">
+      <p>Mérida · España</p>
+      <p>contacto@violetnav.com</p>
+    </div>
+    <div>
+      <h4>Redes</h4>
+      <p>Twitter · GitHub · LinkedIn</p>
+    </div>
+  </div>
+
+  <p class="copyright">© <span id="year"></span> VioletNav Solutions</p>
+</footer>
+
+</body>
+</html>
